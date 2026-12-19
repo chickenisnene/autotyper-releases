@@ -126,13 +126,6 @@ Word(.docx, .doc)와 한글(.hwp, .hwpx) 문서를 열고 F8을 누르면, 새 �
 </details>
 
 <details>
-<summary><b>작성 기록을 꾸미거나 AI 탐지를 피할 수 있나요?</b></summary>
-<br>
-
-쓰기 나름입니다
-</details>
-
-<details>
 <summary><b>창을 닫았는데 왜 남아 있나요?</b></summary>
 <br>
 
