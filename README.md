@@ -1,10 +1,12 @@
 <div align="center">
 
-# 오토타이퍼
+# 글손
 
 ### 붙여 넣은 글을, 사람이 치듯 써 드립니다
 
 한글을 자음과 모음부터 하나하나 치는 Windows 자동 타자 프로그램
+
+<sub>예전 이름: 오토타이퍼</sub>
 
 [![14일 무료로 써 보기](https://img.shields.io/badge/14%EC%9D%BC_%EB%AC%B4%EB%A3%8C%EB%A1%9C_%EC%8D%A8_%EB%B3%B4%EA%B8%B0-0067C0?style=for-the-badge)](https://github.com/chickenisnene/autotyper-releases/releases/latest)
 
@@ -24,7 +26,7 @@ Windows 10(22H2) · 11 · 64비트 | 가입 없음 · 카드 등록 없음
 
 ## 한글을 한글답게 칩니다
 
-사람은 "닭"을 한 번에 치지 않습니다. 오토타이퍼도 그렇습니다.
+사람은 "닭"을 한 번에 치지 않습니다. 글손도 그렇습니다.
 
 <div align="center">
 
@@ -35,7 +37,7 @@ Windows 10(22H2) · 11 · 64비트 | 가입 없음 · 카드 등록 없음
 메모장, 브라우저, Word, 한컴 한글처럼 글자를 칠 수 있는 창이라면 대부분 됩니다. 글을 붙여 넣고, 쓸 곳을 클릭하고, **F8**만 누르세요.
 
 <div align="center">
-<img src="main.png" width="640" alt="오토타이퍼 주 화면. 글을 붙여 넣고 방식을 고른 뒤 시작한다">
+<img src="main.png" width="640" alt="글손 주 화면. 글을 붙여 넣고 방식을 고른 뒤 시작한다">
 </div>
 
 ### 속도만 흉내 내지 않습니다
