@@ -127,7 +127,7 @@ Word(.docx, .doc)와 한글(.hwp, .hwpx) 문서를 열고 F8을 누르면, 새 �
 <summary><b>작성 기록을 꾸미거나 AI 탐지를 피할 수 있나요?</b></summary>
 <br>
 
-아니요. 그런 기능은 없고, 넣을 생각도 없습니다.
+쓰기 나름입니다
 </details>
 
 <details>
